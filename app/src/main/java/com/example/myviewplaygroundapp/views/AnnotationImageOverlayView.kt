@@ -43,6 +43,9 @@ class AnnotationImageOverlayView @JvmOverloads constructor(
             canvas.drawPath(it, paint)
         }
     }
+    // TODO add change color pallte
+    // TODO optimize the whole image & take photo flow
+    // TODO save the edited image into gallery
 
     override fun onTouchEvent(event: MotionEvent?): Boolean {
         event?.let { safeEvent ->
